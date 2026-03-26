@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>14f</title>
+    <style>
+      body {
+        width: 3000px;
+      }
+      .sidebar1 {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        background-color: gray;
+        padding-top: 10px;
+        padding-right: 10px;
+        padding-left: 10px;
+        display: flex;
+        flex-direction: column;
+      }
+      .pp {
+        width: 60px;
+        height: 60px;
+        border-radius: 30px;
+        object-fit: cover;
+        margin-bottom: 10px;
+      }
+      .sidebar2 {
+        background-color: rgb(55, 55, 55);
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 80px;
+        width: 156px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        padding-left: 15px;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        color: white;
+        align-items: center;
+        margin-right: 10px;
+      }
+      .name {
+        color: white;
+        font-size: 14px;
+      }
+
+      .create-new {
+        color: rgb(150, 150, 150);
+        font-size: 25px;
+      }
+
+      .c {
+        color: rgb(150, 150, 150);
+        margin-bottom: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidebar1">
+      <img class="pp" src="/channel-pp/channel-6.jpeg" />
+      <img class="pp" src="/channel-pp/channel-7.jpeg" />
+      <img class="pp" src="/channel-pp/channel-8.jpeg" />
+    </div>
+    <div class="sidebar2">
+      <div class="header">
+        <p class="name">INFO</p>
+        <p class="create-new">+</p>
+      </div>
+      <div>
+        <p class="c"># new-videos</p>
+        <p class="c"># updates</p>
+        <p class="c"># faq</p>
+      </div>
+    </div>
+  </body>
+</html>

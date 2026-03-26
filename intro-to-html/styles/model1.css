@@ -1,0 +1,33 @@
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.model {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 5px;
+  line-height: 50px;
+  margin-bottom: 10px;
+}
+.order {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 10, 70);
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.delivery {
+  background-color: white;
+  color: rgb(0, 10, 70);
+  transition: text-decoration 0.9s;
+  cursor: pointer;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.delivery:hover {
+  text-decoration: underline;
+}

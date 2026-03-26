@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>8d</title>
+  </head>
+  <body>
+    <style>
+      .first-name,
+      .last-name,
+      .email {
+        border-width: 1px;
+        border-style: solid;
+        border-color: rgb(200, 200, 200);
+        padding-top: 12px;
+        padding-bottom: 12px;
+        padding-left: 16px;
+        padding-right: 16px;
+        font-size: 15px;
+        border-radius: 5px;
+        margin-bottom: 15px;
+      }
+      .first-name,
+      .last-name {
+        width: 130px;
+      }
+      .email {
+        margin-top: 0;
+        width: 300px;
+        display: block;
+      }
+      .sign-up-btn {
+        background-color: rgb(10, 50, 250);
+        color: white;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        width: 332px;
+        border-radius: 5px;
+        font-size: 15px;
+        font-weight: bold;
+        margin-top: 0px;
+        margin-bottom: 20px;
+        cursor: pointer;
+        border: none;
+        transition: background-color 0.15s, color 0.15s;
+        display: block;
+      }
+      .sign-up-btn:hover {
+        background-color: skyblue;
+        color: rgb(10, 50, 250);
+      }
+      .sign-up-btn:active {
+        opacity: 0.5;
+      }
+    </style>
+    <input class="first-name" type="text" placeholder="First Name" />
+    <input class="last-name" type="text" placeholder="Last Name" />
+    <input class="email" type="text" placeholder="Email" />
+    <button class="sign-up-btn">Sign Up</button>
+  </body>
+</html>

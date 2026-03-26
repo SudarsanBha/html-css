@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>14b</title>
+    <style>
+      body {
+        height: 3000px;
+      }
+      .right-sidebar {
+        background-color: lightgreen;
+        position: fixed;
+        width: 100px;
+        top: 0;
+        bottom: 0;
+        right: 0;
+      }
+      .overlay {
+        background-color: rgba(0, 0, 0, 0.3);
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .modal {
+        background-color: white;
+        width: 300px;
+        border-radius: 5px;
+        padding: 15px 10px;
+        display: flex;
+        flex-direction: column;
+        row-gap: 5px;
+      }
+
+      .modal-title {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      .modal-content {
+        font-size: 17px;
+        color: rgb(0, 0, 0);
+      }
+      .modal-button {
+        margin-left: 0;
+        padding: 4px 6px;
+      }
+      .btn {
+        padding: 4px 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="right-sidebar">right-sidebar</div>
+    <div class="overlay">
+      <div class="modal">
+        <div class="modal-title">Modal Title</div>
+        <div class="modal-content">This is a model</div>
+        <div><button class="btn">close</button></div>
+      </div>
+    </div>
+  </body>
+</html>
